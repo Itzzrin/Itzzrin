@@ -1,4 +1,4 @@
-## Hi, I'm Karina Salas 👋
+## Holaa, mi nombre es Karina Salas 👋
 <!--
 **Itzzrin/Itzzrin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
